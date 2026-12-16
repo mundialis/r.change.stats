@@ -1,4 +1,4 @@
-FROM mundialis/grass-py3-pdal:latest-alpine
+FROM osgeo/grass-gis:releasebranch_8_5-alpine
 
 WORKDIR /src
 COPY . /src
